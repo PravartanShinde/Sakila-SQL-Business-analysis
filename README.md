@@ -12,7 +12,6 @@ This project analyzes the MySQL Sakila DVD Rental Database using SQL. The focus 
 - Perform basic data quality and exploratory analysis.
 - Answer business-oriented questions using SQL.
 - Practice writing multi-table joins and aggregate queries.
-- Build a portfolio-ready SQL project demonstrating practical SQL skills.
 
 ---
 
@@ -92,9 +91,6 @@ The exploration included:
 
 ## Key Findings
 
-- The Sakila database consists of **23 relational tables** representing a DVD rental business.
-- The business contains **599 customers**, **1000 movies**, and **4581 inventory copies**.
-- Total rental revenue recorded in the dataset is **$67,405**.
 - Every registered customer has rented at least one movie.
 - **42 movies** in the catalog have never been rented.
 - Approximately **20% of the movies generated more than \$100** in rental revenue.
